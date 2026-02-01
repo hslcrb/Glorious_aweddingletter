@@ -22,13 +22,13 @@ export default function GlassCard({ children, className, delay = 0 }: GlassCardP
                 ease: [0.22, 1, 0.36, 1],
             }}
             className={cn(
-                "glass relative w-full rounded-2xl p-8 overflow-hidden",
+                "glass relative w-full rounded-3xl p-10 overflow-hidden",
                 "before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/5 before:to-transparent before:pointer-events-none",
                 className
             )}
         >
-            {/* Decorative Golden Line at top */}
-            <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-gold-start/50 to-transparent" />
+            {/* Decorative Golden Line at top - very subtle */}
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[40%] h-[1px] bg-gradient-to-r from-transparent via-gold-start/20 to-transparent" />
             {children}
         </motion.div>
     );
